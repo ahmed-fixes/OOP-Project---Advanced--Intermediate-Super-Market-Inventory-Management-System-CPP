@@ -1,0 +1,15 @@
+﻿  Admin.cpp
+  Bill.cpp
+  Cart.cpp
+  Customer.cpp
+  DateTime.cpp
+  DiscountEngine.cpp
+  Employee.cpp
+  Feedback.cpp
+  Inventory.cpp
+  LoyaltyProgram.cpp
+  main.cpp
+  Person.cpp
+  Product.cpp
+  Generating Code...
+  new project 12.vcxproj -> C:\Users\Hamza\Desktop\new project 12\x64\Debug\new project 12.exe
